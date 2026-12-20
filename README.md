@@ -1,7 +1,9 @@
 
 <h1 align="center">Hi 👋, I'm Abdelhalim Ebeid</h1>
 
-<h3 align="center">Aspiring .NET Back-End Developer</h3>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=512BD4&center=true&vCenter=true&width=600&lines=Aspiring+.NET+Back-End+Developer;C%23+%7C+ASP.NET+Core+%7C+SQL;Algorithms+%26+Problem+Solving;Always+Learning+New+Technologies" />
+</p>
 
 <p align="center">
   Learning • Coding • Building • Growing
